@@ -1,0 +1,1 @@
+Portfolio multipage. Ajouter vos dossiers images/, certifications/, documents/, demos/ a la racine. Photo de profil attendue : images/mohamed.jpeg. Photos associatives : images/8.jpeg, 7.jpeg, 6.jpeg, 3.jpeg. Ouvrir index.html avec Live Server.
